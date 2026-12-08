@@ -1,0 +1,4 @@
+@keyframes twinkle { from { opacity: .18; transform: scale(.72); } to { opacity: .82; transform: scale(1.18); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

@@ -1,0 +1,26 @@
+:root {
+  font-family: 'Avenir Next', Avenir, 'Segoe UI', sans-serif;
+  color: #fff4f0;
+  background: #100d20;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  --color-bg: #100d20;
+  --color-panel: #1c1530;
+  --color-accent: #d9a7c7;
+  --color-gold: #e8c98a;
+  --color-light: #fff4f0;
+  --color-muted: #b9afc6;
+  --font-body: 'Avenir Next', Avenir, 'Segoe UI', sans-serif;
+  --font-display: 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { min-width: 320px; min-height: 100%; scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { min-width: 320px; min-height: 100vh; margin: 0; }
+button, a { font: inherit; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 4px; }
+::selection { color: #100d20; background: #e8c98a; }
